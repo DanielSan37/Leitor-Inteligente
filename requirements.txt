@@ -1,0 +1,20 @@
+# Leitor Inteligente para Deficientes Visuais - dependências (todas gratuitas e offline)
+
+# Imagem: captura da câmera, filtros, bordas, binarização
+opencv-python>=4.8
+
+# Matemática de sinais: vetores, FFT, projeto de filtros FIR/IIR
+numpy>=1.24
+scipy>=1.10
+
+# Gráficos para a apresentação (histogramas, espectros, resposta em frequência)
+matplotlib>=3.7
+
+# OCR: ponte Python para o Tesseract (o programa Tesseract é instalado à parte, ver docs/instalacao.md)
+pytesseract>=0.3.10
+
+# Síntese de fala offline (usa a voz do próprio sistema operacional)
+pyttsx3>=2.90
+
+# Tocar o áudio filtrado (array NumPy) no alto-falante
+sounddevice>=0.4
