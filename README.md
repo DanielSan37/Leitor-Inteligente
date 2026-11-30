@@ -66,7 +66,9 @@ Leitor-Inteligente/
 ├── docs/
 │   ├── instalacao.md         ← como instalar Python, Tesseract e rodar
 │   └── teoria/               ← (criado etapa a etapa) teoria de PDS de cada módulo
-├── src/
+├── notebooks/                ← um notebook do Google Colab por etapa (teoria + código + figuras)
+│   └── 01_imagem_como_sinal.ipynb
+├── src/                      ← versão final para rodar no Windows com webcam e teclas (Etapa 7)
 │   ├── main.py               ← laço principal: câmera + teclado + pipeline
 │   └── leitor/
 │       ├── camera.py         ← captura de quadros
@@ -87,7 +89,7 @@ Cada etapa termina com: **código funcionando + explicação da teoria + figura 
 | # | Etapa | Conceitos de PDS | Entrega para a apresentação |
 |---|---|---|---|
 | 0 | ✅ Estrutura do repositório e ambiente | — | Diagrama da arquitetura |
-| 1 | Captura da câmera + teclas 1/2 | Amostragem espacial, quantização, imagem como matriz | Quadro capturado e seu histograma |
+| 1 | [A imagem como sinal](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/01_imagem_como_sinal.ipynb) | Amostragem espacial, quantização, imagem como matriz, histograma | Zoom dos pixels, perfil de linha, histograma |
 | 2 | Redução de ruído | Convolução 2D, FIR (média, Gaussiano), IIR recursivo, mediana | Antes/depois + comparação FIR × IIR |
 | 3 | Detecção de bordas | Derivada discreta, Sobel, Canny, passa-altas | Mapa de bordas e recorte da placa |
 | 4 | Binarização | Histograma, limiar de Otsu, limiar adaptativo | Imagem binária pronta para o OCR |
@@ -99,6 +101,10 @@ Cada etapa termina com: **código funcionando + explicação da teoria + figura 
 ---
 
 ## 5. Como rodar (resumo)
+
+**Estudo e desenvolvimento (Google Colab):** abra o notebook da etapa pelo link na tabela acima e rode as células com Shift + Enter. Nada para instalar.
+
+**Demonstração final (Windows, webcam e teclas):**
 
 Veja o passo a passo completo em [`docs/instalacao.md`](docs/instalacao.md).
 
