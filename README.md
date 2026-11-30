@@ -119,13 +119,38 @@ python src/main.py
 
 ---
 
-## 6. Melhorias futuras: ESP32-CAM
+## 6. Melhorias futuras
+
+### 6.1 ESP32-CAM
 
 - Câmera OV2640 + alto-falante (via DAC/I2S) em um protótipo de baixo custo.
 - O ESP32 não roda Tesseract com folga, então as opções são: (a) pré-processar na placa e
   enviar a imagem binária por Wi-Fi para um servidor OCR, ou (b) usar um OCR embarcado leve.
 - Filtros otimizados: FIR com coeficientes em **ponto fixo**, IIR de ordem baixa
   (biquads), que gastam pouca memória e processamento.
+
+### 6.2 Trocar etapas clássicas por modelos de rede neural (e comparar)
+
+Ideia para depois da entrega: substituir duas etapas do pipeline clássico por modelos treinados
+e **comparar as duas abordagens**.
+
+- **Binarização (Etapa 4) por segmentação com rede neural:** um modelo do tipo U-Net
+  (RONNEBERGER et al., 2015) recebe a foto e devolve, pixel a pixel, o que é texto e o que é fundo,
+  no lugar do Otsu (modo PLACA) e do limiar adaptativo (modo LIVRO).
+- **Detecção de bordas e recorte da placa (Etapa 3) por um modelo de detecção:** um detector de
+  texto ou de objetos (por exemplo EAST, ZHOU et al., 2017, ou um detector da família YOLO) acha
+  a região da placa diretamente, no lugar de Canny + contornos + perspectiva.
+
+**Estudo comparativo planejado** (clássico × rede neural), nas mesmas fotos:
+
+| Critério | Como medir |
+|---|---|
+| Assertividade | acerto do OCR (taxa de erro por caractere) e acerto do recorte da placa |
+| Custo computacional | tempo por imagem, memória e tamanho do modelo; se cabe no ESP32 (item 6.1) |
+
+A expectativa é que as redes acertem mais em fotos difíceis (sombra forte, fundo complicado), mas
+custem muito mais processamento e precisem de dados de treino; o pipeline clássico é leve e cada
+passo é explicável com PDS.
 
 ---
 
