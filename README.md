@@ -67,7 +67,8 @@ Leitor-Inteligente/
 │   ├── instalacao.md         ← como instalar Python, Tesseract e rodar
 │   └── teoria/               ← (criado etapa a etapa) teoria de PDS de cada módulo
 ├── notebooks/                ← um notebook do Google Colab por etapa (teoria + código + figuras)
-│   └── 01_imagem_como_sinal.ipynb
+│   ├── 01_imagem_como_sinal.ipynb
+│   └── 02_reducao_de_ruido.ipynb
 ├── src/                      ← versão final para rodar no Windows com webcam e teclas (Etapa 7)
 │   ├── main.py               ← laço principal: câmera + teclado + pipeline
 │   └── leitor/
@@ -90,7 +91,7 @@ Cada etapa termina com: **código funcionando + explicação da teoria + figura 
 |---|---|---|---|
 | 0 | ✅ Estrutura do repositório e ambiente | — | Diagrama da arquitetura |
 | 1 | [A imagem como sinal](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/01_imagem_como_sinal.ipynb) | Amostragem espacial, quantização, imagem como matriz, histograma | Zoom dos pixels, perfil de linha, histograma |
-| 2 | Redução de ruído | Convolução 2D, FIR (média, Gaussiano), IIR recursivo, mediana | Antes/depois + comparação FIR × IIR |
+| 2 | [Redução de ruído](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/02_reducao_de_ruido.ipynb) | Convolução 2D, FIR (média, Gaussiano), IIR recursivo, resposta ao impulso e em frequência | Antes/depois + comparação FIR × IIR |
 | 3 | Detecção de bordas | Derivada discreta, Sobel, Canny, passa-altas | Mapa de bordas e recorte da placa |
 | 4 | Binarização | Histograma, limiar de Otsu, limiar adaptativo | Imagem binária pronta para o OCR |
 | 5 | OCR | (caixa-preta de IA) como o Tesseract usa a imagem binária | Texto reconhecido e taxa de acerto com/sem pré-processamento |
