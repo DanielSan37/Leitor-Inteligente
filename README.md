@@ -132,3 +132,23 @@ python src/main.py
 ## Ferramentas (todas gratuitas)
 
 Python · OpenCV · NumPy · SciPy · Matplotlib · Tesseract OCR (pytesseract) · pyttsx3 · sounddevice
+
+---
+
+## Referências
+
+**Livros-texto**
+- GONZALEZ, R. C.; WOODS, R. E. *Processamento Digital de Imagens*. Pearson. (suavização, derivadas, Sobel, limiarização)
+- RABINER, L. R.; SCHAFER, R. W. *Digital Processing of Speech Signals*. Prentice Hall, 1978. (pré-ênfase, filtragem e espectrograma de voz)
+
+**Artigos por etapa**
+- Etapa 3: CANNY, J. A Computational Approach to Edge Detection. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, v. 8, n. 6, p. 679–698, 1986.
+- Etapa 4 (modo PLACA): OTSU, N. A Threshold Selection Method from Gray-Level Histograms. *IEEE Transactions on Systems, Man, and Cybernetics*, v. 9, n. 1, p. 62–66, 1979.
+- Etapa 4 (modo LIVRO): SAUVOLA, J.; PIETIKÄINEN, M. Adaptive document image binarization. *Pattern Recognition*, v. 33, n. 2, p. 225–236, 2000.
+- Etapa 5: SMITH, R. An Overview of the Tesseract OCR Engine. In: *International Conference on Document Analysis and Recognition (ICDAR)*, 2007.
+
+**Leitores de texto para deficientes visuais**
+- CHEN, X.; YUILLE, A. L. Detecting and Reading Text in Natural Scenes. In: *IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, 2004.
+- YI, C.; TIAN, Y. Portable Camera-Based Assistive Text and Product Label Reading From Hand-Held Objects for Blind Persons. *IEEE/ASME Transactions on Mechatronics*, 2014.
+
+> Observação: sistemas comerciais atuais usam redes neurais para localizar o texto. Este projeto usa de propósito o pipeline clássico, em que cada etapa é um conceito de PDS que pode ser explicado e medido.
