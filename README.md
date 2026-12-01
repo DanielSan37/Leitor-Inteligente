@@ -94,9 +94,9 @@ Cada etapa termina com: **código funcionando + explicação da teoria + figura 
 | 1 | [A imagem como sinal](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/01_imagem_como_sinal.ipynb) | Amostragem espacial, quantização, imagem como matriz, histograma | Zoom dos pixels, perfil de linha, histograma |
 | 2 | [Redução de ruído](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/02_reducao_de_ruido.ipynb) | Convolução 2D, FIR (média, Gaussiano), IIR recursivo, resposta ao impulso e em frequência | Antes/depois + comparação FIR × IIR |
 | 3 | [Detecção de bordas](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/03_deteccao_de_bordas.ipynb) | Derivada discreta, Sobel, Canny, passa-altas | Mapa de bordas e recorte da placa |
-| 4 | Binarização | Histograma, limiar de Otsu, limiar adaptativo | Imagem binária pronta para o OCR |
-| 5 | OCR | (caixa-preta de IA) como o Tesseract usa a imagem binária | Texto reconhecido e taxa de acerto com/sem pré-processamento |
-| 6 | Síntese de fala + filtros de áudio | Sinal 1D, FFT, FIR por janelamento, Butterworth IIR, resposta em frequência | Forma de onda, espectro e espectrograma antes/depois |
+| 4 | [Binarização](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/04_binarizacao.ipynb) | Histograma, limiar de Otsu, limiar adaptativo | Imagem binária pronta para o OCR |
+| 5 | [OCR](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/05_ocr_tesseract.ipynb) | (caixa-preta de IA) como o Tesseract usa a imagem binária | Texto reconhecido e taxa de acerto com/sem pré-processamento |
+| 6 | [Síntese de fala + filtros de áudio](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/06_sintese_de_fala.ipynb) | Sinal 1D, FFT, FIR por janelamento, Butterworth IIR, resposta em frequência | Forma de onda, espectro e espectrograma antes/depois |
 | 7 | Integração e testes | Sistema completo, latência | Demonstração ao vivo |
 | 8 | Melhorias futuras: ESP32-CAM | Recursos limitados, ponto fixo, filtros leves | Slide de trabalhos futuros |
 
