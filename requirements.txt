@@ -13,7 +13,8 @@ matplotlib>=3.7
 # OCR: ponte Python para o Tesseract (o programa Tesseract é instalado à parte, ver docs/instalacao.md)
 pytesseract>=0.3.10
 
-# Síntese de fala offline (usa a voz do próprio sistema operacional)
+# Síntese de fala offline: voz neural Piper (1ª opção) e voz do Windows (reserva)
+piper-tts>=1.3
 pyttsx3>=2.90
 
 # Tocar o áudio filtrado (array NumPy) no alto-falante
