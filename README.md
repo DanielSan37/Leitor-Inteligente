@@ -69,7 +69,8 @@ Leitor-Inteligente/
 ├── notebooks/                ← um notebook do Google Colab por etapa (teoria + código + figuras)
 │   ├── 01_imagem_como_sinal.ipynb
 │   ├── 02_reducao_de_ruido.ipynb
-│   └── 03_deteccao_de_bordas.ipynb
+│   ├── ...
+│   └── 06_sintese_de_fala.ipynb
 ├── src/                      ← versão final para rodar no Windows com webcam e teclas (Etapa 7)
 │   ├── main.py               ← laço principal: câmera + teclado + pipeline
 │   └── leitor/
@@ -97,7 +98,7 @@ Cada etapa termina com: **código funcionando + explicação da teoria + figura 
 | 4 | [Binarização](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/04_binarizacao.ipynb) | Histograma, limiar de Otsu, limiar adaptativo | Imagem binária pronta para o OCR |
 | 5 | [OCR](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/05_ocr_tesseract.ipynb) | (caixa-preta de IA) como o Tesseract usa a imagem binária | Texto reconhecido e taxa de acerto com/sem pré-processamento |
 | 6 | [Síntese de fala + filtros de áudio](https://colab.research.google.com/github/DanielSan37/Leitor-Inteligente/blob/main/notebooks/06_sintese_de_fala.ipynb) | Sinal 1D, FFT, FIR por janelamento, Butterworth IIR, resposta em frequência | Forma de onda, espectro e espectrograma antes/depois |
-| 7 | Integração e testes | Sistema completo, latência | Demonstração ao vivo |
+| 7 | Integração no Windows: [`src/main.py`](src/main.py) | Sistema completo, latência | Demonstração ao vivo com webcam |
 | 8 | Melhorias futuras: ESP32-CAM | Recursos limitados, ponto fixo, filtros leves | Slide de trabalhos futuros |
 
 ---
